@@ -1,0 +1,13 @@
+{
+  "name": "human-in-the-loop-agent",
+  "version": "1.0.0",
+  "description": "An email agent that drafts, checks and waits for a human – with an eval gate and a cost cap.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node src/cli.js demo",
+    "eval": "node src/cli.js eval"
+  }
+}
